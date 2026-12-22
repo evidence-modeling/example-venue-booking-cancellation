@@ -743,10 +743,10 @@
   "30-derived-neg/standard-check-in__neg__visit__state-duplicate-singleton/007-visit.bru": "e215baa9109aa47069e96ff5a836b1925d2fdf53a3732128f242ae9e1eb9d599",
   "30-derived-neg/standard-check-in__neg__visit__state-duplicate-singleton/008-reject.bru": "52be00f37401f7cfaa2e9d6b5d04afa319866dc082355bf5c9afd952f1a93c88",
   "30-derived-neg/standard-check-in__neg__visit__state-duplicate-singleton/folder.bru": "e95ac4fb9c9ccb6ba4dea988d66421296bf8e280490a1d9e261dbb2632a5756a",
-  "README.md": "14209aa7ec76681e8f90cd46a0b10d699fcbaa367b02f1b51701fdc6681c4887",
-  "bruno-tool-binding.json": "ea4afbfc8ce81172d12393d4bb2c360aa7bd119a36e59b3ed4dff58af1527c2e",
+  "README.md": "21a8d72cbd2711aa3d160a4cfb1a0e89faa85b724a7ab01aafd911cca2f20c4d",
+  "bruno-tool-binding.json": "29bcbdbb64653dc00e217ebd6f5763029ea7bbca60d9d8570130f9fb49889582",
   "bruno.json": "ab732907edc79acf2737f632485d01172af3931da46105d43e4a8d8f495698f9",
-  "collection.bru": "2cc31a2a12029acb5c4e97a9f849fd13f44e4eecee4dcdd345fa78963068e81b",
+  "collection.bru": "cc4ed3a7396df367068387aac327b003241f090c3d9ad7c6bd44cbb963fc0f9c",
   "environments/test.bru": "835576f6a0716c39c812886373369091604e322038a8a5b389c9b52dd604e898",
-  "evidence-acceptance.json": "7fa7c69af204cea4157a4b1419b7850eddf6daf361f6e8bf073f80b744824c5d"
+  "evidence-acceptance.json": "9f18935d98d57d65edd99d8a4adbdbeaabe63aca2e03c26c8bd9ef330b4ea398"
 }
