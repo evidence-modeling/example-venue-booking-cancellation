@@ -1,5 +1,15 @@
 # 场地预订与阶梯退改
 
+在 Evidence 桌面端打开本仓库根目录。已安装 Evidence CLI 时，可以在这里运行 `evidence inspect --workspace .`。
+
+下文的 `pnpm` 命令和参考服务使用 [Evidence 主仓库](https://github.com/evidence-modeling/Evidence) 的工具链。在主仓库根目录运行以下命令，后续命令也从该目录执行。
+
+```sh
+pnpm install
+pnpm examples:fetch venue-booking-cancellation
+pnpm nx build cli
+```
+
 主办方选中一个场地档期，库存分配器先占位并返回编号。签约后缴纳押金；预约时到场核销，也可提前取消。这里的目录是 `domain`，占位是预订合同调用的能力（`role.availability-allocator`），双方不直接改库存。
 
 ## 看哪些规则
