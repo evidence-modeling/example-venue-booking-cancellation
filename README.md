@@ -1,13 +1,12 @@
 # 场地预订与阶梯退改
 
-在 Evidence 桌面端打开本仓库根目录。已安装 Evidence CLI 时，可以在这里运行 `evidence inspect --workspace .`。
+在 Evidence 桌面端打开本仓库根目录。
 
-下文的 `pnpm` 命令和参考服务使用 [Evidence 主仓库](https://github.com/evidence-modeling/Evidence) 的工具链。在主仓库根目录运行以下命令，后续命令也从该目录执行。
+使用 Node.js 22.22.2 或更高的 22.x 版本和 npm。在本仓库根目录运行以下命令。安装脚本从 npm 获取 `.evidence-cli-version` 指定的精确版本，连同当前平台的 oasdiff 一起装入 `.evidence-cli/`。请核对打印的版本。安装失败时先检查该版本是否已发布，再检查是否允许安装可选依赖。
 
 ```sh
-pnpm install
-pnpm examples:fetch venue-booking-cancellation
-pnpm nx build cli
+scripts/install-evidence
+scripts/evidence --version
 ```
 
 主办方选中一个场地档期，库存分配器先占位并返回编号。签约后缴纳押金；预约时到场核销，也可提前取消。这里的目录是 `domain`，占位是预订合同调用的能力（`role.availability-allocator`），双方不直接改库存。
@@ -22,12 +21,12 @@ pnpm nx build cli
 
 ## 运行案例
 
-在仓库根目录运行 `pnpm install` 和 `pnpm nx build cli` 后执行：
+在仓库根目录运行以下命令。
 
 ```sh
-pnpm evidence check --workspace examples/venue-booking-cancellation --scope 64124c83-d61a-5260-a54f-b5196d34bb8d
-pnpm evidence story --workspace examples/venue-booking-cancellation --flow free-cancel-before-72h
-pnpm evidence export --workspace examples/venue-booking-cancellation --verify
+scripts/evidence check --workspace . --scope 64124c83-d61a-5260-a54f-b5196d34bb8d
+scripts/evidence story --workspace . --flow free-cancel-before-72h
+scripts/evidence export --workspace . --verify
 ```
 
 在桌面端打开本工作区，按 `Cmd/Ctrl+3` 进入业务流。回放 `standard-check-in` 后在「场地核销申请」使用 What-If 模拟超时，再切到 `oversell-upgrade-compensation` 核对差价回执。
